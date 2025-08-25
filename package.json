@@ -1,0 +1,32 @@
+{
+  "name": "linkdb",
+  "version": "1.0.0",
+  "description": "Site similar ao SteamDB para compartilhamento de links",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server-simple.js",
+    "dev": "nodemon server-simple.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-client": "cd client && npm install",
+    "heroku-postbuild": "npm run install-client && npm run build",
+    "setup": "node setup.js",
+    "sample-data": "node sample-data.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1",
+    "express-rate-limit": "^6.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["links", "sharing", "social", "database"],
+  "author": "Your Name",
+  "license": "MIT"
+}
